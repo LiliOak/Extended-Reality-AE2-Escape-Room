@@ -1,0 +1,4 @@
+repository "ae2@tammjarvelisabet@cloud"
+  path "/"
+    br "/main"
+    co "/main"
