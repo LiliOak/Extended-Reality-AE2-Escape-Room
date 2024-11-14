@@ -2,7 +2,7 @@
     "name": "PlayerControls",
     "maps": [
         {
-            "name": "Move",
+            "name": "Player",
             "id": "04892d66-9016-44be-9d4e-79785d875607",
             "actions": [
                 {
