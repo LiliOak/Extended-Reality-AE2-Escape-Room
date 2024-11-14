@@ -15,25 +15,32 @@ public class SpiderMovement : MonoBehaviour
         navMeshAgent = GetComponent<NavMeshAgent>();
         animationComponent = GetComponent<Animation>();
 
-        animationComponent["Walk"].wrapMode = WrapMode.Loop();
+        animationComponent["walk"].wrapMode = WrapMode.Loop;
         
     }
 
     // Update is called once per frame
     void Update()
     {
-        if (player != null){
+        if (player != null)
+        {
             navMeshAgent.SetDestination(player.position);
         }
 
-        if (navMeshAgent.velocity.magnitude > 0.1f){
-            if (!animationComponent.isPlaying || animationComponent.IsPlaying("Idle")){
-                animationComponent.CrossFade("Walk");
+
+        if (navMeshAgent.velocity.magnitude > 0.1f)
+        {
+            if (!animationComponent.isPlaying || animationComponent.IsPlaying("idle"))
+            {
+                animationComponent.CrossFade("walk", 0.2f);
             }
-            // animationComponent.SetBool("isWalking", true);
-        } else if (!animationComponent.isPlaying || animationComponent.IsPlaying("Walk")){
-            animationComponent.CrossFade("Idle");
-            // animationComponent.SetBool("isWalking", false);
+        }
+        else
+        {
+            if (!animationComponent.isPlaying || animationComponent.IsPlaying("walk"))
+            {
+                animationComponent.CrossFade("idle");
+            }
         }
     }
 }
