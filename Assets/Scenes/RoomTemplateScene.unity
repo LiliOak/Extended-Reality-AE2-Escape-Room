@@ -279,7 +279,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!64 &45141834
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -1750,6 +1750,10 @@ PrefabInstance:
     - target: {fileID: 3703948565602924904, guid: c8c1f1d2ed9248a43b199d1979d52a95, type: 3}
       propertyPath: m_Name
       value: XR Interaction Manager
+      objectReference: {fileID: 0}
+    - target: {fileID: 3703948565602924904, guid: c8c1f1d2ed9248a43b199d1979d52a95, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6223214738663087114, guid: c8c1f1d2ed9248a43b199d1979d52a95, type: 3}
       propertyPath: m_LocalPosition.x
@@ -3294,7 +3298,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4922386547241345127, guid: 6b5d05526b25ebf41b7d2d0f492d160c, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4926875435897843490, guid: 6b5d05526b25ebf41b7d2d0f492d160c, type: 3}
       propertyPath: m_LocalPosition.x
@@ -3524,7 +3528,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &2004876504
 MonoBehaviour:
   m_ObjectHideFlags: 0

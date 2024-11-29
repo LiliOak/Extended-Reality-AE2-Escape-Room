@@ -105,6 +105,7 @@ public class TransitionManager : MonoBehaviour
             }
             isScaling = false;
             scalingComplete = true;
+            StopScaling();
         }
     }
 
@@ -114,6 +115,12 @@ public class TransitionManager : MonoBehaviour
     public void StopScaling()
     {
         spider.SetActive(true);
-        isScaling = false;
+        scalingComplete = true;
+
+
+        foreach (var obj in disappearAfterSccale)
+        {
+            obj.SetActive(false);
+        }
     }
 }
