@@ -3,8 +3,6 @@ using UnityEngine;
 public class VictoryManager : MonoBehaviour
 {
     public Light victoryLight; // Assign the light in the Inspector
-    public GameObject transitionManager;
-    
 
     private void Start()
     {
@@ -34,6 +32,5 @@ public class VictoryManager : MonoBehaviour
         }
 
         Debug.Log("Victory light activated!");
-        transitionManager.SetActive(true);
     }
 }

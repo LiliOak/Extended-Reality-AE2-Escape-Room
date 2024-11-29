@@ -17,6 +17,7 @@ public class TransitionManager : MonoBehaviour
     public List<GameObject> disappearing = new List<GameObject>(); 
     public List<GameObject> disappearAfterSccale = new List<GameObject>();
     public GameObject objectToMove;
+    public GameObject locomotionHandler;
     public Transform targetPosition;
     private bool scalingComplete = false;
 
@@ -115,6 +116,7 @@ public class TransitionManager : MonoBehaviour
     public void StopScaling()
     {
         spider.SetActive(true);
+        locomotionHandler.SetActive(true);
         scalingComplete = true;
 
 

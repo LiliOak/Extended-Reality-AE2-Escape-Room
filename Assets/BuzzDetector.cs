@@ -13,6 +13,7 @@ public class BuzzDetector : MonoBehaviour
     public Transform finalPosition;
     public GameObject grabbable;
     public GameObject rollABall;
+    public GameObject transitionManager;
     bool buzzable;
 
     // Start is called before the first frame update
@@ -35,6 +36,7 @@ public class BuzzDetector : MonoBehaviour
             grabbable.SetActive(false);
             buzzable = false;
             rollABall.SetActive(true);
+            transitionManager.SetActive(true);
         }
     }
 
