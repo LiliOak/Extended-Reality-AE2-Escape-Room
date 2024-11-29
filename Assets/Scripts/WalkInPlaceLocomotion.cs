@@ -10,7 +10,7 @@ public class WalkInPlaceLocomotion : MonoBehaviour
 
     Vector3 previousPosLeft, previousPosRight, direction;
 
-    Vector3 gravity =  new Vector3(0, -9.8f, 0);
+    // Vector3 gravity =  new Vector3(0, -9.8f, 0);
 
     [SerializeField] float speed = 4;
     // Start is called before the first frame update
@@ -36,7 +36,7 @@ public class WalkInPlaceLocomotion : MonoBehaviour
         }
 
         //Applying gravity
-        characterController.Move(gravity * Time.deltaTime);
+        // characterController.Move(gravity * Time.deltaTime);
         SetPreviousPos();
     }
 
