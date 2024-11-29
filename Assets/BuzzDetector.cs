@@ -10,11 +10,14 @@ public class BuzzDetector : MonoBehaviour
     private HapticClipPlayer player;
     public GameObject objectToMove;
     public Transform targetPosition;
+    public Transform finalPosition;
     public GameObject grabbable;
+    public GameObject rollABall;
+    bool buzzable;
 
     // Start is called before the first frame update
     private void OnTriggerEnter(Collider other) {
-        if (other.gameObject.CompareTag("Buzzwire"))
+        if (other.gameObject.CompareTag("Buzzwire") && buzzable)
         {
             Debug.Log("Buzz!");
             PlayHapticClip1();
@@ -23,7 +26,15 @@ public class BuzzDetector : MonoBehaviour
         }
         if (other.gameObject.CompareTag("Goal")) {
             Debug.Log("Win!");
+            grabbable.SetActive(true);
+            buzzable = false;
+            
+        }
+        if (other.gameObject.CompareTag("ActivateRoll")) {
+           StartCoroutine(MoveToFinal());
             grabbable.SetActive(false);
+            buzzable = false;
+            rollABall.SetActive(true);
         }
     }
 
@@ -40,6 +51,7 @@ public class BuzzDetector : MonoBehaviour
     void Awake()
     {
         player = new HapticClipPlayer(clip1);
+        buzzable = true;
     }
 
     public void PlayHapticClip1()
@@ -61,6 +73,17 @@ public class BuzzDetector : MonoBehaviour
             objectToMove.transform.rotation = Quaternion.Euler(0, 0, 0);
             Debug.Log("Object moved");
             grabbable.SetActive(true);
+        }
+    }
+
+    private System.Collections.IEnumerator MoveToFinal() {
+        yield return new WaitForSeconds(0.2f);
+
+        if (objectToMove != null)
+        {
+        objectToMove.transform.position = targetPosition.position;
+        objectToMove.transform.rotation = Quaternion.Euler(0, 0, 0);
+        Debug.Log("Object moved");
         }
     }
 }

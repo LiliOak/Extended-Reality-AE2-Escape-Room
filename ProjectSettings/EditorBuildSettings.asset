@@ -8,6 +8,15 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/RoomTemplateScene.unity
     guid: e1adaadb746a9bc47a35fab7fe69ed32
+  - enabled: 1
+    path: Assets/Scenes/FirstPuzzleRoom.unity
+    guid: e2812b85f65a9c947ba34c94a86de185
+  - enabled: 1
+    path: Assets/Scenes/VRSetupAdditiveScene.unity
+    guid: f5a0e4c71501dd94e809a4064925d0b2
+  - enabled: 1
+    path: Assets/Scenes/Modular Dungeon.unity
+    guid: 27915ac565aadf048b89a94d619c501d
   m_configObjects:
     Unity.XR.Oculus.Settings: {fileID: 11400000, guid: bfa1182bd221b4ca89619141f66f1260, type: 2}
     Unity.XR.WindowsMR.Settings: {fileID: 11400000, guid: dc5a169419fa04987b057f65238cf3ba, type: 2}

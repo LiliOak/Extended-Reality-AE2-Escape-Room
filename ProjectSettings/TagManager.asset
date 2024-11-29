@@ -28,6 +28,8 @@ TagManager:
   - QDSUISection
   - Buzzwire
   - Goal
+  - Ball
+  - ActivateRoll
   layers:
   - Default
   - TransparentFX
